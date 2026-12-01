@@ -1,9 +1,8 @@
-# PID Control with Anti-Hunt on a DIN-Rail Training Rig: Flow Loop and Thermal Loop (Design Stage)
-
+# PID Control with Anti-Hunt on a DIN-Rail Training Rig: Flow Loop and Thermal Loop
 **Learning loop tuning where mistakes are cheap, on two processes with very different dynamics: a fast hydraulic loop (pump speed controlling flow rate, using the rig's 24 V pumps) and a slow thermal loop (a heater in an insulated box). Both work through the behaviours a BMS engineer must recognise and fix (on/off differential, proportional band and offset, integral action, windup, hunting, time-proportioning) with step-test tuning, before the methods are applied to real plant.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-PID%20tuning-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
@@ -14,7 +13,7 @@
 > - **Eight experiments** run on both loops: the same rules give very different behaviour, which is the core lesson of loop tuning.
 > - **Scope note:** the house boiler only allows flow-*temperature* modulation (OpenTherm), not flow-*rate* control, so flow-rate PID is proven here on the rig instead.
 
-**Portfolio position:** Automation level · control loops (portfolio #8, delivery step D). Rig companions: [duty/standby + interlocks](https://github.com/the-control-cabinet/din-rail-rig-duty-standby-interlocks) (#7/#9, same pumps) · [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning) (#12). Method carried to: [OpenTherm boiler control](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome) (step E)
+**Portfolio position:** Automation level · control loops (delivery step D). Rig companions: [duty/standby + interlocks](https://github.com/the-control-cabinet/din-rail-rig-duty-standby-interlocks) (#7/#9, same pumps) · [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning). Method carried to: [OpenTherm boiler control](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome) (step E)
 
 ---
 
@@ -101,7 +100,7 @@ Each run: hypothesis → trend → conclusion, logged in [data/experiment-log.cs
 - [ ] Flow loop: step test, then experiments 1-8
 - [ ] Thermal loop: step test, then experiments 1-8
 - [ ] Compare loops; write up lessons
-- [ ] Re-implement both loops on the Trend IQ411 (#12) and in CODESYS (#13)
+- [ ] Re-implement both loops on the Trend IQ411 and in CODESYS
 
 ## Skills demonstrated (as built)
 | Skill | Evidence |
