@@ -12,6 +12,8 @@
 > - **Two actuators:** relay **time-proportioning** (how BMS often drives on/off plant) and **PWM** (true modulation).
 > - **Eight experiments** run on both loops: the same rules give very different behaviour, which is the core lesson of loop tuning.
 > - **Scope note:** the house boiler only allows flow-*temperature* modulation (OpenTherm), not flow-*rate* control, so flow-rate PID is proven here on the rig instead.
+>
+> **Where it stands (9 Dec 2026):** design stage: rig built/in progress, two loops, eight experiments and the tuning method designed; ESPHome config drafted; experiments to run.
 
 **Portfolio position:** Automation level · control loops (delivery step D). Rig companions: [duty/standby + interlocks](https://github.com/the-control-cabinet/din-rail-rig-duty-standby-interlocks) (#7/#9, same pumps) · [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning). Method carried to: [OpenTherm boiler control](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome) (step E)
 
